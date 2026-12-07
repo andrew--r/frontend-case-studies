@@ -5645,6 +5645,11 @@ title = "How we migrated our Rush.js monorepo to Node type stripping"
 publishedAt = "2025-08-21"
 
 [[framer]]
+id = "https://www.framer.com/blog/lighthouse-13-6/"
+title = "Lighthouse 13.6: how we made PageSpeed Insights more accurate for Framer sites"
+publishedAt = "2026-11-03"
+
+[[framer]]
 id = "https://www.framer.com/blog/selecting-the-unselectable/"
 title = "Selecting the unselectable, how we rebuilt block selection in Framer’s rich-text editor"
 publishedAt = "2026-07-21"
