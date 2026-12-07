@@ -157,6 +157,7 @@ websiteUrl = "https://dev.to"
 [discord]
 name = "Discord"
 websiteUrl = "https://discordapp.com/"
+blogUrl = "https://discord.com/category/engineering"
 
 [ditto]
 name = "Ditto"
@@ -170,6 +171,7 @@ websiteUrl = "https://divriots.com"
 [doordash]
 name = "DoorDash"
 websiteUrl = "https://www.doordash.com"
+blogUrl = "https://careersatdoordash.com/engineering-blog/"
 
 [dropbox]
 name = "Dropbox"
@@ -545,6 +547,7 @@ websiteUrl = "https://scratch.mit.edu"
 [sentry]
 name = "Sentry"
 websiteUrl = "https://sentry.io"
+blogUrl = "https://blog.sentry.io/engineering/"
 
 [shopify]
 name = "Shopify"

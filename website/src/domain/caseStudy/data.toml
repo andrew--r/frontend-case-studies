@@ -1758,6 +1758,11 @@ id = "https://engineering.fb.com/2025/11/11/web/stylex-a-styling-library-for-css
 title = "StyleX: A Styling Library for CSS at Scale"
 publishedAt = "2025-11-11"
 
+[[meta]]
+id = "https://engineering.fb.com/2026/01/12/web/css-at-scale-with-stylex/"
+title = "CSS at Scale With StyleX"
+publishedAt = "2026-01-12"
+
 [[farfetch]]
 id = "https://www.linkedin.com/pulse/need-speed-1-measuring-todays-web-performance-manuel-garcia/"
 title = "The need for speed — 1: measuring today’s web performance"
@@ -2092,6 +2097,26 @@ publishedAt = "2025-05-09"
 id = "https://github.blog/engineering/user-experience/design-system-annotations-part-2-advanced-methods-of-annotating-components/"
 title = "Design system annotations, part 2: Advanced methods of annotating components"
 publishedAt = "2025-05-09"
+
+[[github]]
+id = "https://blog.github.com/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/"
+title = "Improving site performance by shipping more CSS"
+publishedAt = "2026-09-25"
+
+[[github]]
+id = "https://blog.github.com/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/"
+title = "Rendering huge pull requests in the GitHub Copilot app"
+publishedAt = "2026-09-23"
+
+[[github]]
+id = "https://blog.github.com/engineering/architecture-optimization/from-latency-to-instant-modernizing-github-issues-navigation-performance/"
+title = "From latency to instant: Modernizing GitHub Issues navigation performance"
+publishedAt = "2026-05-14"
+
+[[github]]
+id = "https://blog.github.com/engineering/architecture-optimization/the-uphill-climb-of-making-diff-lines-performant/"
+title = "The uphill climb of making diff lines performant"
+publishedAt = "2026-04-03"
 
 [[gitlab]]
 id = "https://youtu.be/ioogrvs2Ejc"
@@ -3837,6 +3862,21 @@ publishedAt = "2023-07-05"
 id = "https://sentry.engineering/blog/session-replay-sdk-bundle-size-optimizations"
 title = "How We Reduced Replay SDK Bundle Size by 35%"
 publishedAt = "2023-11-14"
+
+[[shopify]]
+id = "https://shopify.engineering/webmcp"
+title = "Shipping WebMCP tools in storefronts and Checkout"
+publishedAt = "2026-12-01"
+
+[[shopify]]
+id = "https://shopify.engineering/upgrading-checkout-blocks-app-to-polaris-web-components"
+title = "Upgrading Checkout Blocks app to Polaris web components"
+publishedAt = "2026-07-16"
+
+[[shopify]]
+id = "https://shopify.engineering/mcp-ui-breaking-the-text-wall"
+title = "MCP UI: Breaking the text wall with interactive components"
+publishedAt = "2025-08-05"
 
 [[shopify]]
 id = "https://shopify.engineering/how-17-lines-of-code-improved-shopify-com-loading-by-50"
@@ -5598,6 +5638,16 @@ publishedAt = "2025-03-12"
 id = "https://sentry.engineering/blog/building-a-product-tour-in-react"
 title = "Building a Product Tour in React"
 publishedAt = "2025-04-11"
+
+[[sentry]]
+id = "https://blog.sentry.io/sentry-tunnel-ad-blockers/"
+title = "Keeping events from getting lost to ad blockers"
+publishedAt = "2026-12-01"
+
+[[sentry]]
+id = "https://blog.sentry.io/cut-build-times-delete-cms/"
+title = "How we cut build times by two-thirds by deleting our CMS"
+publishedAt = "2026-05-28"
 
 [[mercedes-benz]]
 id = "https://www.mercedes-benz.io/blog/2022-02-15-running-multiple-versions-of-a-stencil-design-system-without-conflicts"
