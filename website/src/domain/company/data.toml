@@ -356,6 +356,11 @@ name = "LinkedIn"
 websiteUrl = "https://www.linkedin.com"
 blogUrl = "https://www.linkedin.com/blog/engineering"
 
+[lovable]
+name = "Lovable"
+websiteUrl = "https://lovable.dev"
+blogUrl = "https://lovable.dev/blog?category=technical+blog"
+
 [lucidchart]
 name = "Lucidchart"
 websiteUrl = "https://www.lucidchart.com/"

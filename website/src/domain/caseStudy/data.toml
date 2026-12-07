@@ -2883,6 +2883,16 @@ id = "https://lucid.co/techblog/2019/06/17/internationalizing-software-part-thre
 title = "Internationalizing Your Software Part Three: Final Thoughts"
 publishedAt = "2019-06-17"
 
+[[lovable]]
+id = "https://lovable.dev/blog/lovable-realtime-service"
+title = "How we moved our frontend off Firestore and built Lovable Realtime"
+publishedAt = "2026-11-10"
+
+[[lovable]]
+id = "https://lovable.dev/blog/how-we-migrated-lovable-dev-away-from-nextjs"
+title = "How we migrated lovable.dev away from Next.js and turned it into another Lovable app"
+publishedAt = "2026-08-18"
+
 [[lyft]]
 id = "https://eng.lyft.com/typescript-at-lyft-64f0702346ea"
 title = "TypeScript at Lyft"
