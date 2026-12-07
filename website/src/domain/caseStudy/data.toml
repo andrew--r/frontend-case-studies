@@ -983,6 +983,71 @@ id = "https://discord.com/blog/how-discord-modernized-mfa-with-webauthn"
 title = "How Discord Modernized MFA with WebAuthn"
 publishedAt = "2023-12-12"
 
+[[ditto]]
+id = "https://heyditto.ai/blog/reviewing-ui-changes-on-a-budget"
+title = "Reviewing UI changes on a budget"
+publishedAt = "2026-11-05"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/from-a-screen-recording-to-a-chat-rewrite"
+title = "From a screen recording to a chat rewrite"
+publishedAt = "2026-11-03"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/solidjs-three-weeks-later-what-we-learned"
+title = "SolidJS Three Weeks Later: What We Learned"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/solidjs-anti-patterns-we-learned-the-hard-way"
+title = "SolidJS Anti-Patterns We Learned the Hard Way"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/skeleton-loading-states-that-dont-suck"
+title = "Skeleton Loading States That Don't Suck"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/reverse-engineering-chatgpt-scroll-behavior"
+title = "Reverse-Engineering ChatGPT's Scroll Behavior"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/offline-first-with-solid-query-and-indexeddb"
+title = "Offline-First with Solid-Query and IndexedDB"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/ios-pwa-gotchas-safe-areas-and-cameras"
+title = "Mobile PWA Gotchas: Safe Areas, Cameras, and Platform Quirks"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/how-we-measured-solidjs-performance-gains"
+title = "How We Measured Our SolidJS Performance Gains"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/finding-and-fixing-blocking-queries"
+title = "Finding and Fixing Blocking Queries"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/dead-code-cleanup-with-knip"
+title = "Dead Code Cleanup with Knip"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/code-splitting-in-solidjs-lazy-loading-done-right"
+title = "Code Splitting in SolidJS: Lazy Loading Done Right"
+publishedAt = "2026-01-29"
+
+[[ditto]]
+id = "https://heyditto.ai/blog/from-react-to-solidjs-a-migration-story"
+title = "From React to SolidJS: A Migration Story"
+publishedAt = "2026-01-08"
+
 [[divriots]]
 id = "https://divriots.com/blog/switching-to-pnpm"
 title = "A story of how we migrated to pnpm"

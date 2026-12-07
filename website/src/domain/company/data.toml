@@ -158,6 +158,11 @@ websiteUrl = "https://dev.to"
 name = "Discord"
 websiteUrl = "https://discordapp.com/"
 
+[ditto]
+name = "Ditto"
+websiteUrl = "https://heyditto.ai"
+blogUrl = "https://heyditto.ai/blog"
+
 [divriots]
 name = "<div>RIOTS"
 websiteUrl = "https://divriots.com"
