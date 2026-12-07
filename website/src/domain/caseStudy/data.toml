@@ -4068,6 +4068,11 @@ id = "https://stackoverflow.blog/2020/03/31/building-dark-mode-on-stack-overflow
 title = "Building dark mode on Stack Overflow"
 publishedAt = "2020-03-31"
 
+[[strawberry]]
+id = "https://strawberrybrowser.com/blog/react-to-svelte"
+title = "How we Rewrote 130K Lines from React to Svelte in Two Weeks"
+publishedAt = "2026-03-09"
+
 [[stripe]]
 id = "https://stripe.com/blog/connect-front-end-experience"
 title = "Connect: behind the front-end experience"

@@ -570,6 +570,11 @@ websiteUrl = "https://www.spotify.com"
 name = "Stack Overflow"
 websiteUrl = "https://stackoverflow.com"
 
+[strawberry]
+name = "Strawberry"
+websiteUrl = "https://strawberrybrowser.com"
+blogUrl = "https://strawberrybrowser.com/blog"
+
 [stripe]
 name = "stripe"
 websiteUrl = "https://stripe.com"
