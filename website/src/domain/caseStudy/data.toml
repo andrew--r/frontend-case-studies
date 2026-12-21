@@ -2763,6 +2763,21 @@ id = "https://techblog.lycorp.co.jp/en/improve-development-experience-with-flutt
 title = "Improving the product development environment using Flutter Web"
 publishedAt = "2025-05-21"
 
+[[linear]]
+id = "https://linear.app/now/styling-linear-for-the-future-stylex"
+title = "Styling Linear for the future with StyleX"
+publishedAt = "2026-08-26"
+
+[[linear]]
+id = "https://linear.app/now/scaling-the-linear-sync-engine"
+title = "Scaling the Linear Sync Engine"
+publishedAt = "2023-06-29"
+
+[[linear]]
+id = "https://linear.app/now/invisible-details"
+title = "Invisible details - Building contextual menus"
+publishedAt = "2020-09-17"
+
 [[linkedin]]
 id = "https://engineering.linkedin.com/blog/2016/01/smashing-the-monolith"
 title = "Bringing a Modern Javascript Build Pipeline to LinkedIn"

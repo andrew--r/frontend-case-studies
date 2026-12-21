@@ -353,6 +353,11 @@ rssUrl = "https://engineering.klarna.com/feed"
 name = "Line"
 websiteUrl = "https://linecorp.com/en"
 
+[linear]
+name = "Linear"
+websiteUrl = "https://linear.app"
+blogUrl = "https://linear.app/now"
+
 [linkedin]
 name = "LinkedIn"
 websiteUrl = "https://www.linkedin.com"
